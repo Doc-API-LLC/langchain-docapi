@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "langchain-docapi"
+version = "0.1.0"
+description = "LangChain tools for DocAPI — generate PDFs, screenshots, and invoices via API"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Siwan" }]
+readme = "README.md"
+dependencies = [
+    "langchain-core>=0.2.0",
+    "docapi>=0.1.0",
+]
+
+[project.urls]
+Homepage = "https://docapi.com"
+Repository = "https://github.com/docapi/langchain-docapi"
